@@ -7,7 +7,9 @@
 2. On item page add button (with Wishround style) 
 `<a href="#" onclick="wishroundCreateWishitIframe({mid: 'merchant_id', lang: 'pl'}); return false;">Wish It!</a>`
 
-Parameters `source_site` and `merchant_id` will be provided individually
+Parameters `source_site` and `merchant_id` will be provided individually.
+For localization, you can switch Wishround languages by using `lang` parameter (`'pl','en','ua'`)
+Default parameter for Poland is `'pl'`
 ***
 
 ### Development & Production
@@ -34,3 +36,5 @@ dev@wishround.com
 
 ### Highly recommended
 Do not show "Wish It!" button on out of stock items (you need to configure your site)
+
+### 
