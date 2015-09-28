@@ -21,8 +21,8 @@ dev@wishround.com
 
 
 ### Пример установки кнопки на странице товара
-[Стандартное положение](https://www.dropbox.com/s/y4lyhd26om1m01j/wish_it_button_on_hover.png?dl=0)
-[При наведении курсора (hover)](https://www.dropbox.com/s/jiekfimwd1rgyn3/wish_it_button_standart.png?dl=0)
+[Стандартное положение](https://www.dropbox.com/s/jiekfimwd1rgyn3/wish_it_button_standart.png?dl=0)
+[При наведении курсора (hover)](https://www.dropbox.com/s/y4lyhd26om1m01j/wish_it_button_on_hover.png?dl=0)
 
 ### Файлы ico, png, другая графика Wishround
 [Перейти и скачать](https://www.dropbox.com/sh/9gos4ncml2l0tgc/AABeRFkCZzxSmgp2rbUQdDRca?dl=0)
