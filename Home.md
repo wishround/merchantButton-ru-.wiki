@@ -16,6 +16,14 @@ support [@] wishround.com
 ### Видео пример как работает кнопка
 [Видео на Youtube.com](https://youtu.be/at9xm-c5u-k)
 
+### Пример установки кнопки на странице товара
+[Стандартное положение](https://www.dropbox.com/s/y4lyhd26om1m01j/wish_it_button_on_hover.png?dl=0)
+[При наведении курсора (hover)](https://www.dropbox.com/s/jiekfimwd1rgyn3/wish_it_button_standart.png?dl=0)
+
+### Файлы ico, png, другая графика Wishround
+[Перейти и скачать](https://www.dropbox.com/sh/9gos4ncml2l0tgc/AABeRFkCZzxSmgp2rbUQdDRca?dl=0)
+
+
 ### Общая схема взаимодействия
 1. Wishround со своей стороны осуществляет парсинг необходимой информации, если не оговорено иное в рамках интеграции.
 2. Все что нужно сделать для появления функциональности создания желания: разместить ниже указанный код на страницах товара, указав зарегистрированный в системе id merchant
