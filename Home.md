@@ -10,11 +10,15 @@
 Параметры `source_site` и `merchant_id` предоставляются индивидуально.
 ***
 
-Техническая поддержка
-support [@] wishround.com
+### Development и  Production
+Для корректной работы на обоих средах необходимо предоставить URL этих сред для открытия доступа со стороны Wishround
+
+Поддержка интеграций:
+dev@wishround.com
 
 ### Видео пример как работает кнопка
 [Видео на Youtube.com](https://youtu.be/at9xm-c5u-k)
+
 
 ### Пример установки кнопки на странице товара
 [Стандартное положение](https://www.dropbox.com/s/y4lyhd26om1m01j/wish_it_button_on_hover.png?dl=0)
