@@ -15,6 +15,7 @@ CSS и SVG подгружаются из CDN.
 `<link href="https://az798174.vo.msecnd.net/mainprodcdn/wish_btn_v1.css" rel="stylesheet">`
 
 2. На страницу товара добавить кнопку
+
 С обработкой по клику onclick:
 
 `<a href="#" class="wishroundBtn" onclick="wishroundCreateWishitIframe({mid: 'merchant_id', lang: 'ru'}); return false;"><i class="icon-wr"></i><span>Хочу в подарок</span></a>`
