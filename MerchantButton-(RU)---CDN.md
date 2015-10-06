@@ -8,13 +8,13 @@ CSS и SVG подгружаются из CDN.
 ### Подключение Wishround
 
 ***
-1. В `<head>` шаблона страницы _**товара**_ добавить js и css:
+1.1 В `<head>` шаблона страницы _**товара**_ добавить js и css:
 
 `<script type="text/javascript" src="https://wishround.com/ua/content/js/mwishitif.min.js"></script>`
 
 `<link href="https://az798174.vo.msecnd.net/mainprodcdn/wish_btn_v1.css" rel="stylesheet">`
 
-2. На страницу товара добавить кнопку
+1.2 На страницу товара добавить кнопку
 
 С обработкой по клику onclick:
 
