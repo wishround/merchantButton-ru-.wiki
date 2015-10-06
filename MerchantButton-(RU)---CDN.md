@@ -1,18 +1,20 @@
 ### Кнопка "Хочу в подарок"
 
-(Пример кнопки со стилями)[http://wishroundhtml.azurewebsites.net/merch_btn.html]
-CSS и SVG подгружаются из CDN.
+Пример кнопки со стилями
+http://wishroundhtml.azurewebsites.net/merch_btn.html
 
+CSS и SVG подгружаются из CDN.
 
 ### Подключение Wishround
 
 ***
-1. В `<head>` страницы товара добавить
+1. В `<head>` шаблона страницы _**товара**_ добавить
 
 `<script type="text/javascript" src="https://wishround.com/ua/content/js/mwishitif.min.js "></script>`
 
 2. На страницу товара добавить кнопку (первый параграф)
-С обработкой по клику
+
+С обработкой по клику onclick:
 
 `<a href="#" onclick="wishroundCreateWishitIframe({mid: 'merchant_id', lang: 'ru'}); return false;">Хочу в подарок</a>`
 
