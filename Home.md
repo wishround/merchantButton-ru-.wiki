@@ -1,11 +1,11 @@
 ### Код кнопки
 
 ***
-1. В `<head>` страницы товара добавить
+1 В `<head>` страницы товара добавить
 
 `<script type="text/javascript" src="https://wishround.com/ua/content/js/mwishitif.min.js"></script>`
 
-2. На страницу товара добавить кнопку с нужным стилистическим оформлением 
+2 На страницу товара добавить кнопку с нужным стилистическим оформлением 
 
 `<a href="#" onclick="wishroundCreateWishitIframe({mid: 'merchant_id', lang: 'ru'}); return false;">Хочу в подарок</a>`
 
