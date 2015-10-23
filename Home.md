@@ -9,7 +9,7 @@
 
 `<a href="#" onclick="wishroundCreateWishitIframe({mid: 'merchant_id', lang: 'ru'}); return false;">Хочу в подарок</a>`
 
-Параметры `source_site` и `merchant_id` предоставляются индивидуально.
+Параметр `merchant_id` предоставляются индивидуально.
 ***
 
 ### Development и  Production
