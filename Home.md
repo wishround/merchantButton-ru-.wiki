@@ -3,7 +3,7 @@
 ***
 1. В `<head>` страницы товара добавить
 
-`<script type="text/javascript" src="source_site"></script>`
+`<script type="text/javascript" src="https://wishround.com/ua/content/js/mwishitif.min.js"></script>`
 
 2. На страницу товара добавить кнопку с нужным стилистическим оформлением 
 
@@ -36,4 +36,3 @@ dev@wishround.com
 
 ### Файлы ico, png, другая графика Wishround
 [Перейти и скачать](https://www.dropbox.com/sh/9gos4ncml2l0tgc/AABeRFkCZzxSmgp2rbUQdDRca?dl=0)
-
