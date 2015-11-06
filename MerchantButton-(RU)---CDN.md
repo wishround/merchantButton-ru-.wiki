@@ -31,7 +31,6 @@ CSS и SVG подгружаются из CDN.
 `<a href="#" class="wishroundBtn" onclick="wishroundCreateWishitIframe({mid: 'merchant_id', pu:'http://ваш_магазин/ссылка_на товар', lang: 'ru'}); return false;"><i class="icon-wr"></i><span>Хочу в подарок</span></a>`
 
 
-
 ***
 
 ### Общая схема взаимодействия
