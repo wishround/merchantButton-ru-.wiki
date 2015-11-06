@@ -12,7 +12,7 @@ CSS и SVG подгружаются из CDN.
 
 `<script type="text/javascript" src="https://wishround.com/ua/content/js/mwishitif.min.js"></script>`
 
-`<link href="https://az798174.vo.msecnd.net/mainprodcdn/wish_btn_v1.css" rel="stylesheet">`
+`<link href="https://az798174.vo.msecnd.net/mainprodcdn/wish_btn_v2.css" rel="stylesheet">`
 
 1.2 На страницу товара добавить кнопку
 
