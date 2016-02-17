@@ -1,7 +1,6 @@
 ### Кнопка "Хочу в подарок"
 
-Пример кнопки со стилями
-http://wishroundhtml.azurewebsites.net/merch_btn.html
+[Пример кнопки со стилями](http://goo.gl/9qUAws)
 
 CSS и SVG подгружаются из CDN.
 
@@ -10,7 +9,7 @@ CSS и SVG подгружаются из CDN.
 ***
 1.1 В `<head>` шаблона страницы _**товара**_ добавить js и css:
 
-`<script type="text/javascript" src="https://wishround.com/ua/content/js/mwishitif.min.js"></script>`
+`<script type="text/javascript" src="https://az798174.vo.msecnd.net/mainprodcdn/mwishitif.min.js"></script>`
 
 `<link href="https://az798174.vo.msecnd.net/mainprodcdn/wish_btn_v2.css" rel="stylesheet">`
 
@@ -18,10 +17,10 @@ CSS и SVG подгружаются из CDN.
 
 С обработкой по клику onclick:
 
-`<a href="#" class="wishroundBtn" onclick="wishroundCreateWishitIframe({mid: 'merchant_id', lang: 'ru'}); return false;"><i class="icon-wr"></i><span>Хочу в подарок</span></a>`
+`<a href="#" class="wishroundBtn" onclick="wishroundCreateWishitIframe({mid: 'merchant_id', lang: 'ru'}); return false;"><i class="icon-wr"></i><span>Хочу в подарок!</span></a>`
 
 Параметр `merchant_id` предоставляются индивидуально.
-Параметр lang можно установить в зависимости от ваших параметров языка сайта по умолчанию (ru,en,ua)
+Параметр lang можно установить в зависимости от ваших параметров языка сайта по умолчанию - ru. Доступные варианты:  ru, en, ua
 
 1.3 Кнопка не на странице товара
 
