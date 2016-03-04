@@ -11,7 +11,7 @@ CSS и SVG подгружаются из CDN.
 ***
 **1.1 В `<head>` шаблона страницы _**товара**_ добавить js и css:**
 
-`<script type="text/javascript" src="https://az798174.vo.msecnd.net/mainprodcdn/mwishitif.min.js"></script>`
+`<script type="text/javascript" src="https://az798174.vo.msecnd.net/mainprodcdn/ua_mwishitif_v2.min.js"></script>`
 
 `<link href="https://az798174.vo.msecnd.net/mainprodcdn/wish_btn_v2.css" rel="stylesheet">`
 
