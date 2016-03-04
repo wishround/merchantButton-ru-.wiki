@@ -39,7 +39,12 @@ currency|  | UAH | Валюта
 Пример использования:  
 Если требуется установить кнопку не на странице товара, а, например, в каталоге с превьюшками, то нужно использовать тот же код + параметр pu: 'http://ваш_магазин/ссылка_на товар'  
 
-`<a href="#" class="wishroundBtn" onclick="wishroundCreateWishitIframe({mid: 'merchant_id', pu:'http://ваш_магазин/ссылка_на товар', lang: 'ru'}); return false;"><i class="icon-wr"></i><span>Хочу в подарок</span></a>`  
+`<a href="#" class="wishroundBtn" onclick="wishroundCreateWishitIframe({mid: 'merchant_id', pu:'http://ваш_магазин/ссылка_на товар', lang: 'ru'}); return false;"><i class="icon-wr"></i><span>Хочу в подарок</span></a>` 
+
+Пример передачи дополнительных параметров в ручном режиме без парсера:  
+`
+<a href="#" class="wishroundBtn" onclick="wishroundCreateWishitIframe({mid: 'merchant_id', put: 'api', price: 123, title:'Test title', images: ['http://site.com/image.jpg', 'http://site.com/image2.jpg']}); return false;"><i class="icon-wr"></i><span>Хочу в подарок</span></a>
+`
 
 ***
 
@@ -71,3 +76,9 @@ support@wishround.com
 
 ### Файлы ico, png, другая графика Wishround
 [Перейти и скачать](https://www.dropbox.com/sh/9gos4ncml2l0tgc/AABeRFkCZzxSmgp2rbUQdDRca?dl=0)
+
+### История изменений ###
+| Дата       | Внесенные изменения                                                                 |
+| ---------- | ----------------------------------------------------------------------------------- |
+| 01.02.2016 | Финальная версия документации                                                       |
+| 04.03.2016 | Обновление js ссылки в CDN, необходимо обновить параметры. Добавлен пример использования без парсера |
